@@ -18,8 +18,8 @@ var _transitioning: bool = false
 # --- Timer & Bintang ---
 # Batas waktu (detik) sebelum bintang ke-3 hilang. Bisa diatur per level di Inspector.
 @export var level_time_limit: float = 60.0
-const STAR_ICON_FILLED := "res://Assets/UI/Component/GStar_UI.png"
-const STAR_ICON_EMPTY := "res://Assets/UI/Component/PStar_UI.png"
+const STAR_ICON_FILLED := "res://Assets/UI/reimport/GStar_UI.png"
+const STAR_ICON_EMPTY := "res://Assets/UI/reimport/PStar_UI.png"
 
 var elapsed: float = 0.0
 var star_collected: bool = false
