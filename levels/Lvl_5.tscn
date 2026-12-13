@@ -245,66 +245,90 @@ invisible_interval = 0.9
 
 [node name="SpikeA1" parent="RealityA/CanvasGroup" instance=ExtResource("9_joy1c")]
 position = Vector2(1414, -385)
-visible_interval = 2.0
+visible_interval = 1.0
+invisible_interval = 3.5
 
 [node name="SpikeB1" parent="RealityA/CanvasGroup" instance=ExtResource("9_joy1c")]
 position = Vector2(1414, -121)
-visible_interval = 2.0
+visible_interval = 1.0
+invisible_interval = 3.5
 
 [node name="SpikeC1" parent="RealityA/CanvasGroup" instance=ExtResource("9_joy1c")]
 position = Vector2(1414, 143)
-visible_interval = 2.0
+visible_interval = 1.0
+invisible_interval = 3.5
 
 [node name="SpikeA2" parent="RealityA/CanvasGroup" instance=ExtResource("9_joy1c")]
 position = Vector2(1670, -385)
-visible_interval = 1.5
+visible_interval = 1.0
+invisible_interval = 3.5
+start_delay = 0.9
 
 [node name="SpikeB2" parent="RealityA/CanvasGroup" instance=ExtResource("9_joy1c")]
 position = Vector2(1670, -121)
-visible_interval = 1.5
+visible_interval = 1.0
+invisible_interval = 3.5
+start_delay = 0.9
 
 [node name="SpikeC2" parent="RealityA/CanvasGroup" instance=ExtResource("9_joy1c")]
 position = Vector2(1670, 143)
-visible_interval = 1.5
+visible_interval = 1.0
+invisible_interval = 3.5
+start_delay = 0.9
 
 [node name="SpikeA3" parent="RealityA/CanvasGroup" instance=ExtResource("9_joy1c")]
 position = Vector2(1918, -385)
+visible_interval = 1.0
+invisible_interval = 3.5
+start_delay = 1.8
 
 [node name="SpikeB3" parent="RealityA/CanvasGroup" instance=ExtResource("9_joy1c")]
 position = Vector2(1918, -121)
+visible_interval = 1.0
+invisible_interval = 3.5
+start_delay = 1.8
 
 [node name="SpikeC3" parent="RealityA/CanvasGroup" instance=ExtResource("9_joy1c")]
 position = Vector2(1918, 143)
+visible_interval = 1.0
+invisible_interval = 3.5
+start_delay = 1.8
 
 [node name="SpikeA4" parent="RealityA/CanvasGroup" instance=ExtResource("9_joy1c")]
 position = Vector2(2174, -385)
-visible_interval = 2.0
-invisible_interval = 5.0
+visible_interval = 1.0
+invisible_interval = 3.5
+start_delay = 2.7
 
 [node name="SpikeB4" parent="RealityA/CanvasGroup" instance=ExtResource("9_joy1c")]
 position = Vector2(2174, -121)
-visible_interval = 2.0
-invisible_interval = 5.0
+visible_interval = 1.0
+invisible_interval = 3.5
+start_delay = 2.7
 
 [node name="SpikeC4" parent="RealityA/CanvasGroup" instance=ExtResource("9_joy1c")]
 position = Vector2(2174, 143)
-visible_interval = 2.0
-invisible_interval = 5.0
+visible_interval = 1.0
+invisible_interval = 3.5
+start_delay = 2.7
 
 [node name="SpikeA5" parent="RealityA/CanvasGroup" instance=ExtResource("9_joy1c")]
 position = Vector2(2438, -385)
-visible_interval = 2.0
-invisible_interval = 5.0
+visible_interval = 1.0
+invisible_interval = 3.5
+start_delay = 3.6
 
 [node name="SpikeB5" parent="RealityA/CanvasGroup" instance=ExtResource("9_joy1c")]
 position = Vector2(2438, -121)
-visible_interval = 2.0
-invisible_interval = 5.0
+visible_interval = 1.0
+invisible_interval = 3.5
+start_delay = 3.6
 
 [node name="SpikeC5" parent="RealityA/CanvasGroup" instance=ExtResource("9_joy1c")]
 position = Vector2(2438, 143)
-visible_interval = 2.0
-invisible_interval = 5.0
+visible_interval = 1.0
+invisible_interval = 3.5
+start_delay = 3.6
 
 [node name="Star" parent="RealityA" instance=ExtResource("11_3jf4j")]
 position = Vector2(1394, -406)
@@ -427,28 +451,32 @@ invisible_interval = 0.9
 
 [node name="SpikeS1" parent="RealityB/CanvasGroup" instance=ExtResource("9_joy1c")]
 position = Vector2(2941, 121)
-visible_interval = 2.0
-invisible_interval = 0.9
+visible_interval = 0.8
+invisible_interval = 1.7
 
 [node name="SpikeS2" parent="RealityB/CanvasGroup" instance=ExtResource("9_joy1c")]
 position = Vector2(3197, 121)
-visible_interval = 2.0
-invisible_interval = 0.9
+visible_interval = 0.8
+invisible_interval = 1.7
+start_delay = 0.35
 
 [node name="SpikeS3" parent="RealityB/CanvasGroup" instance=ExtResource("9_joy1c")]
 position = Vector2(3197, -143)
-visible_interval = 2.0
-invisible_interval = 0.9
+visible_interval = 0.8
+invisible_interval = 1.7
+start_delay = 0.7
 
 [node name="SpikeS4" parent="RealityB/CanvasGroup" instance=ExtResource("9_joy1c")]
 position = Vector2(3197, -391)
-visible_interval = 2.0
-invisible_interval = 0.9
+visible_interval = 0.8
+invisible_interval = 1.7
+start_delay = 1.05
 
 [node name="SpikeS5" parent="RealityB/CanvasGroup" instance=ExtResource("9_joy1c")]
 position = Vector2(3197, -655)
-visible_interval = 2.0
-invisible_interval = 0.9
+visible_interval = 0.8
+invisible_interval = 1.7
+start_delay = 1.4
 
 [node name="Exit" parent="RealityB" instance=ExtResource("14_x6rxa")]
 position = Vector2(3333, -1029)
@@ -456,14 +484,14 @@ position = Vector2(3333, -1029)
 [node name="UI" type="CanvasLayer" parent="."]
 
 [node name="RealityIndicator" type="Label" parent="UI"]
-theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.55)
-theme_override_constants/shadow_offset_x = 2
-theme_override_constants/shadow_offset_y = 2
 offset_left = 20.0
 offset_top = 8.0
 offset_right = 203.0
 offset_bottom = 49.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.55)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
 theme_override_constants/outline_size = 10
 theme_override_fonts/font = ExtResource("10_e6on7")
 theme_override_font_sizes/font_size = 35

@@ -3,6 +3,9 @@ extends Area2D
 # Interval (detik): lama spike terlihat (ON) dan tersembunyi (OFF)
 @export var visible_interval: float = 1.0
 @export var invisible_interval: float = 1.0
+# Jeda sebelum spike pertama kali muncul. Dipakai untuk membentuk gelombang
+# antar kelompok spike tanpa mengubah interval siklusnya.
+@export var start_delay: float = 0.0
 
 @onready var sprite_on: Sprite2D = $ON
 @onready var sprite_off: Sprite2D = $OFF
@@ -14,8 +17,12 @@ var _initialized: bool = false
 
 func _ready() -> void:
 	body_entered.connect(_on_body_entered)
-	_apply_state(true)
-	_time_left = visible_interval
+	if start_delay > 0.0:
+		_apply_state(false)
+		_time_left = start_delay
+	else:
+		_apply_state(true)
+		_time_left = visible_interval
 
 func _process(delta: float) -> void:
 	_time_left -= delta
