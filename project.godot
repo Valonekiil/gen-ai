@@ -15,6 +15,13 @@ run/main_scene="uid://buhox54e6gwgn"
 config/features=PackedStringArray("4.5", "Forward Plus")
 config/icon="uid://rxu1rx8kjqx3"
 
+[display]
+
+window/size/viewport_width=1152
+window/size/viewport_height=648
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+
 [autoload]
 
 SignalBus="*res://autoload/SignalBus.gd"
